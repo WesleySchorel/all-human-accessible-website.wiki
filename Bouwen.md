@@ -29,6 +29,7 @@ Tijdens de bouwfase ga ik mijn code dus aanpassen zodat deze pagina toegankelijk
 ```
 
 Voor de feedback knop heb ik een klein stukje JavaScript gebruikt: 
+Bij een interactie veranderd de html de tekst.
 ```js
 function myFeedback() {
   var x = document.getElementById("feedback-button");
