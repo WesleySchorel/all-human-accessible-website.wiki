@@ -14,7 +14,8 @@ Om informatie op mijn website te laten zien gebruik ik accordeons
         mensen nodig hebben, zoals grote letters, braille, spraak, symbolen of eenvoudigere taal.
         <br><br>
         </p>
-      </div>```
+      </div>
+```
 
 Een issue in mijn repositorie voor deze website wordt aangeraden een ander HTML element te gebruiken hiervoor. 
 Tijdens de bouwfase ga ik mijn code dus aanpassen zodat deze pagina toegankelijker wordt.
