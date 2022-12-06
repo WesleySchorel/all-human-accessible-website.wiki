@@ -27,3 +27,15 @@ Tijdens de bouwfase ga ik mijn code dus aanpassen zodat deze pagina toegankelijk
     mensen nodig hebben, zoals grote letters, braille, spraak, symbolen of eenvoudigere taal.
 </details>
 ```
+
+Voor de feedback knop heb ik een klein stukje JavaScript gebruikt: 
+```js
+function myFeedback() {
+  var x = document.getElementById("feedback-button");
+  if (x.innerHTML === "Bedankt voor uw feedback.") {
+      x.innerHTML = "Vond u deze pagina nuttig?";
+  } else {
+      x.innerHTML = "Bedankt voor uw feedback.";
+  }
+}
+```
