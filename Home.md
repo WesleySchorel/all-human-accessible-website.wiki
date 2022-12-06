@@ -1,5 +1,5 @@
 # Navigatie
 
-## 🔍 Analyse
+## 
 ## 🎨 Ontwerpen
 ## 🔧 Bouwen
