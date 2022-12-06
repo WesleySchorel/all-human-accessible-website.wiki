@@ -19,4 +19,5 @@ Ik heb mijn website getest zoals het artikel [https://web.dev/how-to-review/](ht
 ## Navigatie met screenreader:
 Ik heb mijn website getest met een screenreader. De screenreader las alle content op de gewenste manier voor en kwam geen rare dingen tegen. De screenreader werkt dus zoals het moet.
 
-## Ik heb alle feedback van de opdrachtgever doorgenomen, kijk na of de iconen goed worden doorgenomen door een screenreader. Voeg donkere modus toe en voeg een feedback functie toe. Ik heb stil gestaan bij de feedback van de opdrachtgever en hierbij nagedacht hoe ik dit op mijn website kon verwerken. Ik heb in de ontwerpfase hierbij een paar kleine schetsen gemaakt zodat ik een beter beeld had van hoe ik de feedback kon verwerken.
+## Feedback opdrachtgever:
+Ik heb alle feedback van de opdrachtgever doorgenomen, kijk na of de iconen goed worden doorgenomen door een screenreader. Voeg donkere modus toe en voeg een feedback functie toe. Ik heb stil gestaan bij de feedback van de opdrachtgever en hierbij nagedacht hoe ik dit op mijn website kon verwerken. Ik heb in de ontwerpfase hierbij een paar kleine schetsen gemaakt zodat ik een beter beeld had van hoe ik de feedback kon verwerken.
