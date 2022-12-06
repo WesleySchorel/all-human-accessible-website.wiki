@@ -10,11 +10,11 @@ Volgens de accessibility test van lighthouse heeft mijn website een score van 10
 ## Handmatig testen:
 Ik heb mijn website getest zoals het artikel [https://web.dev/how-to-review/](https://web.dev/how-to-review/) aanraad. In dit artikel staat beschreven hoe je een website handmatig kan testen door te kijken naar keypoints, Just because something is focusable doesn’t mean it’s usable en Don’t forget offscreen content.
 
-Key points: Het eerste wat ik op mijn website heb getest is het navigeren doormiddel van het toetsenbord. Ik heb mijn tab toetsgebruikt en door middel van de tab toets kon ik overal op de website komen. 
+**Key points:** Het eerste wat ik op mijn website heb getest is het navigeren doormiddel van het toetsenbord. Ik heb mijn tab toetsgebruikt en door middel van de tab toets kon ik overal op de website komen. 
 
-Just because something is focusable doesn’t mean it’s usable: Je kon knoppen bedienen en gebruiken door de spate en/of de enter knop op het toetsenbord. Alle interacties konden dus worden gebruikt door het toetsenbord.
+**Just because something is focusable doesn’t mean it’s usable:** Je kon knoppen bedienen en gebruiken door de spate en/of de enter knop op het toetsenbord. Alle interacties konden dus worden gebruikt door het toetsenbord.
 
-Don’t forget offscreen content: Op mijn website is er sprake van content die niet zichtbaar is. Dus dit moet ik gaan oplossen.
+**Don’t forget offscreen content:** Op mijn website is er sprake van content die niet zichtbaar is. Dus dit moet ik gaan oplossen.
 
 ## Navigatie met screenreader:
 Ik heb mijn website getest met een screenreader. De screenreader las alle content op de gewenste manier voor en kwam geen rare dingen tegen. De screenreader werkt dus zoals het moet.
